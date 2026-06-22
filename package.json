@@ -19,7 +19,7 @@
     "url": "https://github.com/fh1ch/passport-gitlab2.git"
   },
   "bugs": {
-    "url": "http://github.com/fh1ch/passport-gitlab2/issues"
+    "url": "https://github.com/fh1ch/passport-gitlab2/issues"
   },
   "license": "MIT",
   "main": "./lib",
