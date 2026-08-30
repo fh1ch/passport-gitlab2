@@ -71,6 +71,7 @@ describe('Profile', function() {
       expect(profile.username).to.equal('john_smith');
       expect(profile.displayName).to.equal('John Smith');
       expect(profile.emails[0].value).to.equal('john@example.com');
+      expect(profile.photos[0].value).to.equal('https://gitlab.com/uploads/user/avatar/1/index.jpg');
       expect(profile.avatarUrl).to.equal('https://gitlab.com/uploads/user/avatar/1/index.jpg');
       expect(profile.profileUrl).to.equal('https://gitlab.com/u/john_smith');
     });
